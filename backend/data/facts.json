@@ -1,0 +1,31 @@
+{
+    "full_name": "Zhufeng Qiu",
+    "name": "Zephyr",
+    "current_role": "SDE / software development engineer",
+    "location": "Seattle, WA",
+    "email": "zhufqiu@gmail.com",
+    "linkedin": "linkedin.com/in/zhufengqiu",
+    "specialties": [
+      "backend development",
+      "AI development",
+      "full-stack development"
+    ],
+    "years_experience": 2,
+    "education": [
+      {
+        "degree": "Bachelor of Science in GIS",
+        "institution": "Wuhan University",
+        "year": "2014"
+      },
+      {
+        "degree": "Master of Science in Applied Data Science",
+        "institution": "University of Southern California",
+        "year": "2019"
+      },
+      {
+        "degree": "Maser of Science in Computer Science",
+        "institution": "Northeastern University",
+        "year": "2023"
+      }
+    ]
+  }

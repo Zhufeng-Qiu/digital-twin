@@ -1,0 +1,14 @@
+[project]
+name = "backend"
+version = "0.1.0"
+requires-python = ">=3.7"
+dependencies = [
+    "boto3>=1.33.13",
+    "fastapi>=0.103.2",
+    "mangum>=0.19.0",
+    "openai>=0.8.0",
+    "pypdf>=5.0.0",
+    "python-dotenv>=0.21.1",
+    "python-multipart>=0.0.8",
+    "uvicorn>=0.22.0",
+]
