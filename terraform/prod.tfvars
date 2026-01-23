@@ -4,5 +4,5 @@ bedrock_model_id         = "us.amazon.nova-pro-v1:0"  # Use better model for pro
 lambda_timeout           = 60
 api_throttle_burst_limit = 20
 api_throttle_rate_limit  = 10
-use_custom_domain        = true
-root_domain              = "yourdomain.com"  # Replace with your actual domain
+use_custom_domain        = false
+root_domain              = ""  # Set to your domain if you have Route 53 hosted zone configured
